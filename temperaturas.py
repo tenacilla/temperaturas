@@ -32,13 +32,13 @@ print(f"Dias por encima de los {umbral_calor} grados: ", contar_mayores(temperat
 for i in range(1, len(temperaturas)):
     diferencia = temperaturas[i]-temperaturas[i-1]
     if diferencia>0:
-        tendencia ="🔼 sube"
+        tendencia =" 🔼 sube"
     elif diferencia<0:
         tendencia ="🔽 baja"
     else:
         tendencia ="🔹 estable"
 
-    print(f"Dia {i} -> Dia {i+1} : {tendencia} {round (diferencia,2)} Grados")
+    print(f"Dia {i} -> Dia {i+1} : {tendencia} {round(abs(diferencia),2)} Grados")
 
 print("------CLASIFICACION DE TEMPERATURAS------")
 print(resumen_temperaturas(temperaturas))
